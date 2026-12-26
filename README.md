@@ -4,30 +4,6 @@
 
 I build full-stack web applications, backend APIs, and AI-powered features. I enjoy turning ideas into practical applications with reliable APIs and responsive interfaces.
 
-- 🎯 Seeking early-career Software Engineer and Full-Stack Engineer roles
-- 💻 Interested in full-stack development, real-time applications, and AI integrations
-- 🌐 [Portfolio](https://meghajohnbabuportfolio.netlify.app/)
-- 💼 [LinkedIn](https://www.linkedin.com/in/megha-john-babu/)
-- 📫 meghajohnbabu@gmail.com
-
-### Tech Stack
-
-**Languages:** Python, Java, JavaScript, TypeScript, C++, C, SQL, Go  
-**Frontend:** React, Next.js, Tailwind CSS, HTML, CSS  
-**Backend:** Node.js, NestJS, FastAPI, Express  
-**Databases and APIs:** PostgreSQL, MySQL, MongoDB, REST APIs, GraphQL, WebSockets  
-**Cloud and Tools:** AWS, Docker, GitHub Actions, Linux/Unix, Git  
-**Additional Tools:** Cursor, Claude, GitHub Copilot
-
-### Featured Projects
-
-- **SyncPad** — Real-time collaborative editor built with Next.js, NestJS, PostgreSQL, and WebSockets.
-- **AgentFlow** — AI-powered platform that organizes unstructured notes and reports into summaries and actionable tasks.
-- **Real-Time Chat Application** — Multi-user chat app built with React, Node.js, Express, MongoDB, and Socket.io.
-
-Thanks for visiting my profile!
-
----
 
 ### 🔗 Connect with Me:
 
@@ -62,8 +38,6 @@ Thanks for visiting my profile!
 ![Vue.js](https://img.shields.io/badge/Vue.js-42B883?style=flat&logo=vue.js&logoColor=white)
 ![Recharts](https://img.shields.io/badge/Recharts-FF6384?style=flat&logo=recharts&logoColor=white)
 ![Framer Motion](https://img.shields.io/badge/Framer_Motion-0055FF?style=flat&logo=framer&logoColor=white)
-![Tiptap](https://img.shields.io/badge/Tiptap-000000?style=flat&logo=tiptap&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux_Toolkit-764ABC?style=flat&logo=redux&logoColor=white)
 
 **Backend:**  
 
