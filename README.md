@@ -1,18 +1,31 @@
-<h1 align="center">Hi 👋, I'm Megha John Babu</h1>
-<h3 align="center">A passionate Software Engineer | Full Stack Developer </h3>
+# Hi, I'm Megha John Babu 👋
 
----
+### Full-Stack Software Engineer | React, TypeScript, Node.js, Python
 
-### 🧠 About Me:
+I build full-stack web applications, backend APIs, and AI-powered features. I enjoy turning ideas into practical applications with reliable APIs and responsive interfaces.
 
-Hi, I’m **Megha John Babu** — a self-driven full stack software developer who loves building clean, fast, and real-world applications.  
-From crafting REST APIs with **Spring Boot** to styling interactive UIs with **React**, I enjoy creating complete solutions from backend logic to frontend design.  
-I’m currently exploring cloud deployment and leveling up my system design skills for production-ready apps.
+- 🎯 Seeking early-career Software Engineer and Full-Stack Engineer roles
+- 💻 Interested in full-stack development, real-time applications, and AI integrations
+- 🌐 [Portfolio](https://meghajohnbabuportfolio.netlify.app/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/megha-john-babu/)
+- 📫 meghajohnbabu@gmail.com
 
-- 🎯 **Actively looking for Software Engineering & Full-Stack Development roles**
-- 💻 I love building full stack projects with real functionality
-- 📫 Reach me at: **meghajohnbabu@gmail.com**
-- 🌐 Portfolio: **https://meghajohnbabuportfolio.netlify.app/**
+### Tech Stack
+
+**Languages:** Python, Java, JavaScript, TypeScript, C++, C, SQL, Go  
+**Frontend:** React, Next.js, Tailwind CSS, HTML, CSS  
+**Backend:** Node.js, NestJS, FastAPI, Express  
+**Databases and APIs:** PostgreSQL, MySQL, MongoDB, REST APIs, GraphQL, WebSockets  
+**Cloud and Tools:** AWS, Docker, GitHub Actions, Linux/Unix, Git  
+**Additional Tools:** Cursor, Claude, GitHub Copilot
+
+### Featured Projects
+
+- **SyncPad** — Real-time collaborative editor built with Next.js, NestJS, PostgreSQL, and WebSockets.
+- **AgentFlow** — AI-powered platform that organizes unstructured notes and reports into summaries and actionable tasks.
+- **Real-Time Chat Application** — Multi-user chat app built with React, Node.js, Express, MongoDB, and Socket.io.
+
+Thanks for visiting my profile!
 
 ---
 
