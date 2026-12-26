@@ -7,7 +7,7 @@ I build full-stack web applications, backend APIs, and AI-powered features. I en
 
 ### 🔗 Connect with Me:
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&style=for-the-badge)](https://www.linkedin.com/in/john27052001/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-blue?logo=linkedin&style=for-the-badge)](https://www.linkedin.com/in/megha-john-babu/)
 [![GitHub](https://img.shields.io/badge/GitHub-171515?logo=github&style=for-the-badge)](https://github.com/John27052001)
 [![Email](https://img.shields.io/badge/Email-grey?logo=gmail&style=for-the-badge)](mailto:meghajohnbabu@gmail.com)
 
